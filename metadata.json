@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Global B2B Portal",
+  "description": "An enterprise-grade B2B wholesale transaction, procurement, and supplier management portal featuring dashboards, bulk ordering, catalog, RFQs, billing, and logistics tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
